@@ -1,0 +1,23 @@
+name: Cards
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: seek0999v2/readme-cards@v1
+        with:
+          cards: |
+            header seek0999v2 "Building Polaris · a free Fortnite companion app for Windows · map, shop, sprites and patch notes, read straight from the game files"
+            repo seek0999v2/Polaris
+            release seek0999v2/Polaris
+            stats seek0999v2
+            languages seek0999v2
+            calendar seek0999v2
